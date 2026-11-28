@@ -12,12 +12,17 @@ pipeline {
                 dotnetRestore()
             }
         }
-	    stage('Build') {
-            steps {
-                dotnetBuild()
-            }
-        }
-        stage('Sonar') {
+		stage('Build') {
+			steps {
+				dotnetBuild()
+			}
+		}
+		stage('Test') {
+			steps {
+				sh 'dotnet test ServerHelper.sln --no-restore'
+			}
+		}
+		stage('Sonar') {
             environment {
                 scannerHome = tool 'SonarScanner for MSBuild'
             }

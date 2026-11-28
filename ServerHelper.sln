@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.9.34728.123
+# Visual Studio Version 18
+VisualStudioVersion = 18.12.12412.261 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerHelper", "ServerHelper\ServerHelper.csproj", "{99777151-55AF-4407-8912-0956E218641E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerHelper.Tests", "ServerHelper.Tests\ServerHelper.Tests.csproj", "{A2BCC667-7B43-83FC-6223-06A7E288AB95}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{99777151-55AF-4407-8912-0956E218641E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{99777151-55AF-4407-8912-0956E218641E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{99777151-55AF-4407-8912-0956E218641E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2BCC667-7B43-83FC-6223-06A7E288AB95}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2BCC667-7B43-83FC-6223-06A7E288AB95}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2BCC667-7B43-83FC-6223-06A7E288AB95}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2BCC667-7B43-83FC-6223-06A7E288AB95}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

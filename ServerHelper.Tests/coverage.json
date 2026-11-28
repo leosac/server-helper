@@ -1,0 +1,374 @@
+{
+  "ServerHelper.dll": {
+    "D:\\leosac\\server-helper\\ServerHelper\\JwtService.cs": {
+      "Leosac.ServerHelper.JwtService": {
+        "System.String Leosac.ServerHelper.JwtService::CreateToken(System.String,System.Collections.Generic.IList`1<System.String>,System.String)": {
+          "Lines": {
+            "23": 2,
+            "24": 2,
+            "25": 2
+          },
+          "Branches": []
+        },
+        "System.String Leosac.ServerHelper.JwtService::CreateToken(System.Collections.Generic.IEnumerable`1<System.Security.Claims.Claim>,System.Collections.Generic.IList`1<System.String>,System.String)": {
+          "Lines": {
+            "28": 3,
+            "29": 3,
+            "31": 3,
+            "32": 3,
+            "33": 3,
+            "34": 3,
+            "35": 3,
+            "37": 3,
+            "39": 3,
+            "40": 3
+          },
+          "Branches": []
+        },
+        "System.IdentityModel.Tokens.Jwt.JwtSecurityToken Leosac.ServerHelper.JwtService::CreateJwtToken(System.Collections.Generic.IEnumerable`1<System.Security.Claims.Claim>,Microsoft.IdentityModel.Tokens.SigningCredentials,System.DateTime)": {
+          "Lines": {
+            "43": 3,
+            "44": 3,
+            "45": 3,
+            "46": 3,
+            "47": 3,
+            "48": 3,
+            "49": 3
+          },
+          "Branches": []
+        },
+        "System.Nullable`1<System.DateTime> Leosac.ServerHelper.JwtService::GetExpirationDate(System.String)": {
+          "Lines": {
+            "52": 2,
+            "53": 2,
+            "54": 1,
+            "55": 1,
+            "56": 1,
+            "57": 1,
+            "60": 1,
+            "61": 2
+          },
+          "Branches": [
+            {
+              "Line": 53,
+              "Offset": 12,
+              "EndOffset": 14,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 1
+            },
+            {
+              "Line": 53,
+              "Offset": 12,
+              "EndOffset": 43,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 1
+            }
+          ]
+        },
+        "System.Security.Claims.Claim[] Leosac.ServerHelper.JwtService::CreateBaseClaims()": {
+          "Lines": {
+            "64": 5,
+            "65": 5,
+            "66": 5,
+            "67": 5,
+            "68": 5,
+            "69": 5,
+            "70": 5
+          },
+          "Branches": []
+        },
+        "System.Security.Claims.Claim[] Leosac.ServerHelper.JwtService::CreateClaims(System.String,System.Collections.Generic.IList`1<System.String>,System.String)": {
+          "Lines": {
+            "73": 4,
+            "74": 4,
+            "75": 4,
+            "76": 4,
+            "77": 2,
+            "78": 12,
+            "79": 3,
+            "80": 3,
+            "81": 3,
+            "82": 2,
+            "83": 4,
+            "84": 2,
+            "85": 2,
+            "86": 2,
+            "87": 4,
+            "88": 4
+          },
+          "Branches": [
+            {
+              "Line": 76,
+              "Offset": 37,
+              "EndOffset": 39,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 2
+            },
+            {
+              "Line": 78,
+              "Offset": 83,
+              "EndOffset": 50,
+              "Path": 1,
+              "Ordinal": 3,
+              "Hits": 3
+            },
+            {
+              "Line": 78,
+              "Offset": 83,
+              "EndOffset": 85,
+              "Path": 0,
+              "Ordinal": 2,
+              "Hits": 2
+            },
+            {
+              "Line": 76,
+              "Offset": 37,
+              "EndOffset": 99,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 4
+            },
+            {
+              "Line": 83,
+              "Offset": 112,
+              "EndOffset": 114,
+              "Path": 0,
+              "Ordinal": 4,
+              "Hits": 2
+            },
+            {
+              "Line": 83,
+              "Offset": 112,
+              "EndOffset": 134,
+              "Path": 1,
+              "Ordinal": 5,
+              "Hits": 4
+            }
+          ]
+        },
+        "Microsoft.IdentityModel.Tokens.SigningCredentials Leosac.ServerHelper.JwtService::CreateSigningCredentials()": {
+          "Lines": {
+            "91": 3,
+            "92": 3,
+            "94": 3,
+            "95": 3,
+            "96": 3,
+            "97": 3,
+            "98": 3,
+            "99": 3,
+            "100": 3
+          },
+          "Branches": [
+            {
+              "Line": 94,
+              "Offset": 15,
+              "EndOffset": 17,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 3
+            },
+            {
+              "Line": 94,
+              "Offset": 15,
+              "EndOffset": 35,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 0
+            }
+          ]
+        },
+        "System.Void Leosac.ServerHelper.JwtService::.ctor(Microsoft.Extensions.Options.IOptions`1<Leosac.ServerHelper.JwtSettings>)": {
+          "Lines": {
+            "12": 1,
+            "13": 1,
+            "14": 1,
+            "15": 1
+          },
+          "Branches": []
+        },
+        "System.Void Leosac.ServerHelper.JwtService::.ctor(Leosac.ServerHelper.JwtSettings)": {
+          "Lines": {
+            "17": 6,
+            "18": 6,
+            "19": 6,
+            "20": 6
+          },
+          "Branches": []
+        }
+      }
+    },
+    "D:\\leosac\\server-helper\\ServerHelper\\JwtSettings.cs": {
+      "Leosac.ServerHelper.JwtSettings": {
+        "System.Byte[] Leosac.ServerHelper.JwtSettings::get_ProcessLifetimeKey()": {
+          "Lines": {
+            "8": 6
+          },
+          "Branches": []
+        },
+        "System.String Leosac.ServerHelper.JwtSettings::get_Key()": {
+          "Lines": {
+            "10": 26
+          },
+          "Branches": []
+        },
+        "System.String Leosac.ServerHelper.JwtSettings::get_KeyFile()": {
+          "Lines": {
+            "12": 14
+          },
+          "Branches": []
+        },
+        "System.String Leosac.ServerHelper.JwtSettings::get_Issuer()": {
+          "Lines": {
+            "14": 4
+          },
+          "Branches": []
+        },
+        "System.String Leosac.ServerHelper.JwtSettings::get_Audience()": {
+          "Lines": {
+            "16": 4
+          },
+          "Branches": []
+        },
+        "System.Int32 Leosac.ServerHelper.JwtSettings::get_Expiration()": {
+          "Lines": {
+            "18": 22
+          },
+          "Branches": []
+        },
+        "System.Boolean Leosac.ServerHelper.JwtSettings::IsEnabled()": {
+          "Lines": {
+            "21": 4,
+            "22": 4,
+            "23": 4
+          },
+          "Branches": [
+            {
+              "Line": 22,
+              "Offset": 12,
+              "EndOffset": 14,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 3
+            },
+            {
+              "Line": 22,
+              "Offset": 12,
+              "EndOffset": 30,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 1
+            }
+          ]
+        },
+        "System.Byte[] Leosac.ServerHelper.JwtSettings::GetKey(System.Boolean)": {
+          "Lines": {
+            "26": 9,
+            "27": 9,
+            "28": 9,
+            "29": 1,
+            "30": 1,
+            "31": 1,
+            "32": 9,
+            "33": 6,
+            "34": 6,
+            "36": 3,
+            "37": 2,
+            "38": 2,
+            "39": 1,
+            "43": 1,
+            "44": 1,
+            "45": 1,
+            "46": 2,
+            "48": 1,
+            "49": 9
+          },
+          "Branches": [
+            {
+              "Line": 28,
+              "Offset": 14,
+              "EndOffset": 16,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 4
+            },
+            {
+              "Line": 28,
+              "Offset": 14,
+              "EndOffset": 32,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 5
+            },
+            {
+              "Line": 28,
+              "Offset": 35,
+              "EndOffset": 37,
+              "Path": 0,
+              "Ordinal": 2,
+              "Hits": 1
+            },
+            {
+              "Line": 28,
+              "Offset": 35,
+              "EndOffset": 51,
+              "Path": 1,
+              "Ordinal": 3,
+              "Hits": 9
+            },
+            {
+              "Line": 32,
+              "Offset": 62,
+              "EndOffset": 64,
+              "Path": 0,
+              "Ordinal": 4,
+              "Hits": 6
+            },
+            {
+              "Line": 32,
+              "Offset": 62,
+              "EndOffset": 79,
+              "Path": 1,
+              "Ordinal": 5,
+              "Hits": 3
+            },
+            {
+              "Line": 36,
+              "Offset": 84,
+              "EndOffset": 86,
+              "Path": 0,
+              "Ordinal": 6,
+              "Hits": 2
+            },
+            {
+              "Line": 38,
+              "Offset": 99,
+              "EndOffset": 101,
+              "Path": 0,
+              "Ordinal": 8,
+              "Hits": 1
+            },
+            {
+              "Line": 38,
+              "Offset": 99,
+              "EndOffset": 132,
+              "Path": 1,
+              "Ordinal": 9,
+              "Hits": 2
+            },
+            {
+              "Line": 36,
+              "Offset": 84,
+              "EndOffset": 140,
+              "Path": 1,
+              "Ordinal": 7,
+              "Hits": 1
+            }
+          ]
+        }
+      }
+    }
+  }
+}
