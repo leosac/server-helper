@@ -10,7 +10,7 @@
 dotnet test --solution ServerHelper.sln --coverlet --report-trx
 ```
 
-The shared settings exclude generated code and test assemblies, but do not restrict coverage to the ServerHelper assembly or enforce the previous 81% line-coverage threshold. CI uses the shared library workflow on Windows and archives test and coverage reports.
+The shared settings exclude generated code and test assemblies, but do not restrict coverage to the ServerHelper assembly or enforce the previous 81% line-coverage threshold. CI uses the shared library workflow on Windows and archives test and coverage reports. Build and promotion settings are centralized in `.github/workflow-config.json`.
 
 ## Release promotion
 

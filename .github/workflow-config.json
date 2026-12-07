@@ -1,0 +1,8 @@
+{
+  "solution": "ServerHelper.sln",
+  "dotnetVersion": [
+    "8.0.x",
+    "10.0.x"
+  ],
+  "packagePath": "ServerHelper/bin/Release/*.nupkg"
+}
